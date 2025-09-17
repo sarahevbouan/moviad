@@ -1,0 +1,231 @@
+:root {
+    --space: 2rem;
+}
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+#root {
+    height: 100%;
+}
+
+body {
+    /* background-color: #f0f8ff; */
+    /* background-color: #121212; */
+    font-family: 'Courier New', Courier, monospace;
+    /* width: 100vw; */
+    /* color: #e0e0e0; */
+    /* min-height: 100vh; */
+    position: relative;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    /* margin-bottom: var(--space); */
+    padding: 0 var(--space);
+    /* background-color: black; */
+    /* background-color: #1e1e1e; */
+    height: 6rem;
+    /* color: #ffa500; */
+    /* color: #ffd700; */
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 10;
+    font-weight: bold;
+}
+
+.brand{
+    font-size: 1.5rem;
+}
+
+.navlist {
+    display: flex;
+    gap: var(--space);
+    /* align-items: center; */
+}
+
+.navlist > a {
+    color: inherit;
+    text-decoration: none;
+}
+
+.navlist-wrap {
+    display: flex;
+    gap: var(--space);
+    
+}
+
+.theme-toggle svg {
+    width: 20px;
+}
+
+.app-wrap {
+    /* width: 100%; */
+    height: 100%;
+    min-height: 100vh;
+}
+
+.main-wrap {
+    padding: var(--space);
+    /* background-color: aliceblue; */
+    margin-top: 6rem;
+}
+
+.movielist-wrap {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space);
+    margin: auto;
+    margin-top: var(--space);
+    
+    width: 80%;
+    
+    /* padding: 0 var(--space); */
+}
+
+.movie-card {
+    flex: 20%;
+    border-radius: 10px;
+    /* box-shadow: 0 0 4px 0 #e2e1e1; */
+    /* box-shadow: 0 0 4px 0 #2c2c2c; */
+    /* background-color: white; */
+    /* background-color: #1e1e1e; */
+    transition: transform 0.2s;
+}
+
+.movie-card:hover {
+    transform: translateY(-5px);
+}
+
+.movie-card:hover .vote {
+    transform: rotateZ(45deg);
+    font-weight: bold;
+}
+
+.card-body {
+    /* flex: 1; */
+    width: 100%;
+    position: relative;
+}
+
+.card-details {
+    /* flex: 1; */
+    /* width: 100%; */
+    margin: 2rem 0 2rem;
+    padding: 0 1rem;
+}
+
+.card-details >p {
+    margin-top: 0.5rem;
+    font-size: 12px;
+}
+
+.card-body >.poster-img {
+    min-width: 100%;
+    border-radius: 10px;
+    /* height: 200px; */
+}
+
+
+.favourite-emoji {
+    position: absolute;
+    top: 5px;
+    right: 5px;
+    /* fill: rgb(211, 207, 207); */
+    fill: #6e6e6e;
+    width: 2rem;
+    transition: fill 0.3s, transform 0.3s;
+    /* color: white; */
+    /* background-color: rgba(0, 0, 0, 0.5); */
+}
+
+.favourite-emoji:hover {
+    cursor: pointer;
+    transform: scale(1.2, 1.2);
+}
+
+.favourited {
+    /* fill: red; */
+    fill: #ff4c4c;
+    /* filter: invert(20%) sepia(100%) saturate(90%) */
+}
+
+form {
+    width: 100%;
+    position: sticky;
+    top: 6.5rem;
+    z-index: 20;
+    
+}
+
+.input-group {
+    width: 100%;
+    /* border: 0.1px solid orange; */
+    border-radius: 50px;
+    /* background-color: white; */
+    /* background-color: #1e1e1e; */
+    /* box-shadow: 0 0 10px #c5c5c5; */
+    /* box-shadow: 0 0 2px #ffd700; */
+    
+}
+
+input {
+    display: inline-block;
+    padding: 1rem;
+    border-radius: 50px;
+    border: none;
+    /* color: inherit; */
+    background-color: inherit;
+    /* background-color: white; */
+    /* background-color: #1e1e1e; */
+    /* outline: 0.5px solid orange; */
+}
+
+input:focus {
+    outline: none;
+}
+
+input[type="text"] {
+    width: 90%;
+    color: inherit;
+}
+
+input[type="submit"] {
+    width: 10%;
+    /* background-color: orange; */
+    /* background-color: #ffd700; */
+    cursor: pointer;
+}
+
+.vote {
+    border-radius: 50%;
+    /* border: 1px solid orange; */
+    height: 2rem;
+    width: 2rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    float: right;
+    clear: both;
+    /* background-color: black; */
+    /* background-color: #ffd700; */
+    margin-right: 1rem;
+    transition: transform 0.2s font-weight 0.2s;
+}
+
+.vote p {
+    font-size: 10px;
+    /* color: white; */
+    /* color: black; */
+}
+
+.see-more > p{
+    cursor: pointer;
+}
